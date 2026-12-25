@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -1 32 32">
+  <style>.coracao { fill: #00468b } @media (prefers-color-scheme: dark) { .coracao { fill: #2f6fb3 } }</style>
+  <path class="coracao" d="M16 29C6 21 1 16 1 9.500C1 4.500 4.500 1 9 1C12 1 14.500 2.500 16 5C17.500 2.500 20 1 23 1C27.500 1 31 4.500 31 9.500C31 16 26 21 16 29Z"/>
+  <path d="M6 14H11L14 8L18 20L21 14H26" fill="none" stroke="#63ff8b" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
